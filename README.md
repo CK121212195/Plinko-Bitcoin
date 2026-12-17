@@ -1,15 +1,11 @@
-# 🟢 Plinko Bitcoin
+# Plinko Bitcoin → SATS PLINKO
 
-物理演算でSatsが跳ねる、爽快なビットコイン・プリンクゲームです。
+**このゲームは「ビットコインのおもちゃばこ」に引っ越して、3D になりました。**
+👉 https://satoshi-catcher.pages.dev/plinko/
 
-## 📝 概要
-ピンの間をボールが不規則に落ちていく古典的なアーケードゲーム（Plinko）を、ビットコインテーマで美しく再現しました。重力と確率の軌道を見守り、高倍率のゾーンを目指します。
+**This game has moved to the Bitcoin Toybox and is now 3D:** https://satoshi-catcher.pages.dev/plinko/
 
-## 🚀 特徴
-- 🌀 予測不能なバウンスを再現する正確な物理シミュレーション
-- 🎨 ビットコイナー好みのスタイリッシュなダークカラーUI
-- ⚡ サーバー不要で高速に動作する100%クライアントサイド設計
-
-## ⚡ Value for Value
-ボールが良いゾーンに落ちた時の興奮を、Value for Valueの精神で開発者にシェアしていただけると幸いです。
-- Lightning Address: brashridge65@walletofsatoshi.com# Plinko-Bitcoin
+- このリポジトリの `index.html` は、新しい場所へ案内するだけのページです（GitHub Pages で開くと、自動で移動します）。前のゲームのコードは、git の履歴に残っています。
+- 新しいゲームのソース：https://github.com/CK121212195/Satoshi-Catcher （`plinko/`）
+- 投げ銭の受け取り先（Lightning Address）：`kotokoto@walletofsatoshi.com`
+- 新しい版は、無料の「あそびクレジット」だけで動きます（LNbits の支払いは使っていません）。
